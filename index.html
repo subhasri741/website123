@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Hub</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef6ff;
+            color: #222;
+        }
+
+        /* Header */
+        header {
+            background-color: #173f75;
+            color: white;
+            text-align: center;
+            padding: 38px 20px;
+        }
+
+        header h1 {
+            font-size: 28px;
+            margin-bottom: 16px;
+        }
+
+        header p {
+            font-size: 14px;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #2865a2;
+            text-align: center;
+            padding: 13px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0 18px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #d5e8ff;
+        }
+
+        /* Welcome Section */
+        .welcome {
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .welcome h2 {
+            color: #173f75;
+            margin-bottom: 16px;
+        }
+
+        .welcome p {
+            margin-bottom: 15px;
+        }
+
+        .welcome button {
+            background-color: #173f75;
+            color: white;
+            border: none;
+            padding: 11px 22px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .welcome button:hover {
+            background-color: #2865a2;
+        }
+
+        /* Content Sections */
+        .section {
+            background-color: white;
+            margin: 15px;
+            padding: 38px 20px;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        .section h2 {
+            color: #173f75;
+            margin-bottom: 15px;
+        }
+
+        .section p {
+            margin: 12px 0;
+            font-size: 14px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #173f75;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 18px;
+            font-size: 14px;
+        }
+
+        /* Mobile View */
+        @media (max-width: 600px) {
+            nav a {
+                margin: 0 7px;
+                font-size: 12px;
+            }
+
+            header h1 {
+                font-size: 24px;
+            }
+
+            .section {
+                margin: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>STUDENT HUB</h1>
+        <p>Your Gateway to Campus Life</p>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#activities">Activities</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Welcome Section -->
+    <section class="welcome" id="home">
+        <h2>Welcome to Student Hub</h2>
+        <p>Learn, Explore and Grow Together!</p>
+        <p>A platform for students to discover learning opportunities and campus activities.</p>
+
+        <button onclick="document.getElementById('courses').scrollIntoView({behavior:'smooth'})">
+            Explore Now
+        </button>
+    </section>
+
+    <!-- Courses Section -->
+    <section class="section" id="courses">
+        <h2>Our Courses</h2>
+        <p>Artificial Intelligence and Data Science</p>
+        <p>Computer Science and Engineering</p>
+        <p>Information Technology</p>
+        <p>Electronics and Communication</p>
+    </section>
+
+    <!-- Activities Section -->
+    <section class="section" id="activities">
+        <h2>Student Activities</h2>
+        <p>Technical Workshops</p>
+        <p>Cultural Events</p>
+        <p>Sports Competitions</p>
+        <p>Project Exhibitions</p>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: studenthub@gmail.com</p>
+        <p>Location: Tiruchirappalli, Tamil Nadu</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Student Hub | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
+
